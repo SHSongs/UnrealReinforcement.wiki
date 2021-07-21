@@ -1,8 +1,8 @@
 Welcome to the unreal reinforcement wiki!
 
-## [Abstract](1.-Abstract.md)  
-## [Introduction](2.-Introduction.md)  
-## [Background](3.-Background.md)  
-## [Deep-Reinforcement Learning using socket communication](4.-Deep-Reinforcement-Learning-using-socket-communication.md)  
-## [Experiments](5.-Experiments.md)  
-## [Conclusion](6.-Conclusion.md)  
+## [Abstract](https://github.com/SHSongs/UnrealReinforcement/wiki/1.-Abstract)  
+## [Introduction](https://github.com/SHSongs/UnrealReinforcement/wiki/2.-Introduction)  
+## [Background](https://github.com/SHSongs/UnrealReinforcement/wiki/.-Background.md)  
+## [Deep-Reinforcement Learning using socket communication](https://github.com/SHSongs/UnrealReinforcement/wiki/4.-Deep-Reinforcement-Learning-using-socket-communication.md)  
+## [Experiments](https://github.com/SHSongs/UnrealReinforcement/wiki/5.-Experiments.md)  
+## [Conclusion](https://github.com/SHSongs/UnrealReinforcement/wiki/6.-Conclusion.md)  
